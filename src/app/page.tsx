@@ -115,15 +115,14 @@ const skills: Skill[] = [
 // ─── Bilingual text (EN / JP) for the recruiter-facing sections ──────────
 const T = {
   en: {
-    heroTag: "Exploring New Frontiers",
+    heroTag: "Open to Junior Web Engineer roles in Japan",
     heroHiIm: "Hi, I'm",
     name: "Saha Jewel Kumar",
-    latest: "  Latest Blogs",
+    latest: "Latest Blogs",
     latestSub: "Thoughts and tutorials I've shared",
-    heroTitle:
-      "Full Stack Developer | Building Scalable, High-Performance Web Applications",
+    heroTitle: "Full Stack Developer (React / Next.js / TypeScript)",
     heroDesc:
-      "I specialize in developing modern web applications using Next.js, TypeScript, Prisma, and PostgreSQL, focusing on clean architecture, robust backend systems, and intuitive frontend experiences that solve real-world problems.",
+      "Based in Saitama, available to work in Tokyo. I transitioned from civil engineering to web development and have been learning since 2023 while working full-time in Japan. Using React (Next.js), TypeScript, Prisma, and PostgreSQL, I build web applications that solve real problems in daily life in Japan — including Anshin Stay, a rental platform for foreign residents, and Mimamori, an elderly care support app.",
     downloadEnglishResume: "Download Resume",
 
     downloadJapaneseResume: " Download Japanese Resume",
@@ -133,17 +132,17 @@ const T = {
     aboutTitle: "About Me",
     aboutSub: "Get to know me better",
     aboutIntro:
-      "👋 Hello! I'm a dedicated Full Stack Developer with a strong focus on building scalable, high-performance web applications and solving real-world problems.",
-    aboutP2Pre: "My programming journey began over",
-    aboutP2Years: "3 years ago,",
+      "👋 Hello! I'm a Full Stack Developer who transitioned from civil engineering to web development, focused on building web applications that solve real problems in daily life in Japan.",
+    aboutP2Pre: "I started learning programming in",
+    aboutP2Years: "2023,",
     aboutP2Post:
-      "and since then I have continuously worked on mastering the modern web ecosystem, prioritizing clean, efficient, maintainable code.",
-    aboutP3Pre: "I specialize in the",
-    aboutP3Stack: "MERN stack and Next.js",
+      "and while working full-time, I have been studying through self-learning and an online school — handling everything from requirements and design to implementation, testing, and deployment in my personal projects.",
+    aboutP3Pre: "My core stack is",
+    aboutP3Stack: "React / Next.js and TypeScript",
     aboutP3Post:
-      "working with TypeScript, Prisma, and PostgreSQL to design robust backend systems and intuitive interfaces.",
+      "with full-stack development using Prisma and PostgreSQL, including authentication, role-based access control, and real-time notifications. My flagship projects are Anshin Stay, a rental platform for foreign residents, and Mimamori, an elderly care support app.",
     aboutQuote:
-      '💡 "Code is like humor. When you have to explain it, it\'s bad." - Cory House',
+      '💡 "Not just building it — thinking about the lives of the people who use it." The accuracy and planning skills from my current job are what I bring to development.',
     skillsTitle: "Skills & Expertise",
     skillsSub: "Technologies I work with",
     journeyTitle: "My Journey",
@@ -211,15 +210,14 @@ const T = {
     footerRights: "© 2026 Saha Jewel Kumar. All rights reserved.",
   },
   jp: {
-    heroTag: "新たな挑戦を探求中",
+    heroTag: "日本でジュニアWebエンジニアとして転職活動中",
     heroHiIm: "はじめまして、",
     name: "サハ　ジュエル　クマル",
     latest: "最新の記事",
     latestSub: "共有したい思考とガイド",
-    heroTitle:
-      "フルスタックデベロッパー ｜ スケーラブルで高性能なWebアプリケーションを構築",
+    heroTitle: "フルスタックデベロッパー（React / Next.js / TypeScript）",
     heroDesc:
-      "Next.js、TypeScript、Prisma、PostgreSQLを用いたモダンなWebアプリケーション開発を専門としています。クリーンなアーキテクチャ、堅牢なバックエンドシステム、そして実際の課題を解決する直感的なフロントエンド体験の構築を重視しています。",
+      "埼玉県在住で、東京都内での勤務も可能です。土木エンジニアからWeb開発へ転向し、2023年から仕事と両立しながら独学とオンラインスクールで学んできました。React（Next.js）・TypeScript・Prisma・PostgreSQLを用いて、外国人向け賃貸プラットフォーム「Anshin Stay」と高齢者見守りアプリ「Mimamori」など、日本の暮らしの課題を解決するWebアプリケーションを個人開発しています。",
     downloadJapaneseResume: "履歴書をダウンロード",
     downloadJapaneseWorkHistory: "職務経歴書をダウンロード",
     downloadEnglishResume: "英語の履歴書をダウンロード",
@@ -228,17 +226,17 @@ const T = {
     aboutTitle: "自己紹介",
     aboutSub: "私についてもっと知る",
     aboutIntro:
-      "👋 こんにちは！スケーラブルで高性能なWebアプリケーションの構築と、実際の課題解決に強くこだわるフルスタックデベロッパーです。",
-    aboutP2Pre: "プログラミングの旅を始めたのは",
-    aboutP2Years: "3年以上前、",
+      "👋 こんにちは！土木エンジニアからWeb開発へ転向したフルスタックデベロッパーです。日本で暮らす人々の実際の課題を解決するWebアプリケーションづくりに力を入れています。",
+    aboutP2Pre: "プログラミングを学び始めたのは",
+    aboutP2Years: "2023年からで、",
     aboutP2Post:
-      "それ以来、クリーンで効率的、保守しやすいコードを重視しながら、モダンなWebエコシステムの習得に継続的に取り組んでいます。",
-    aboutP3Pre: "専門としているのは",
-    aboutP3Stack: "MERNスタックとNext.js",
+      "本業と両立しながら独学とオンラインスクールで学び、要件整理から設計・実装・テスト・デプロイまで一貫して個人開発を行ってきました。",
+    aboutP3Pre: "中心としている技術は",
+    aboutP3Stack: "React / Next.js と TypeScript",
     aboutP3Post:
-      "で、TypeScript、Prisma、PostgreSQLを用いて堅牢なバックエンドシステムと直感的なインターフェースを設計しています。",
+      "で、PrismaとPostgreSQLを用いたバックエンド、認証・権限管理、リアルタイム通知まで含めたフルスタック開発が得意です。代表作は外国人向け賃貸プラットフォーム「Anshin Stay」と高齢者見守りアプリ「Mimamori」です。",
     aboutQuote:
-      "💡「コードはユーモアのようなもの。説明しなければ伝わらないなら、それは良くないコードだ。」- コリー・ハウス",
+      "💡「作るだけでなく、使う人の暮らしまで考える」— 現職で培った正確性と段取り力を、開発でも大切にしています。",
     skillsTitle: "スキル＆専門技術",
     skillsSub: "使用している技術",
     journeyTitle: "私の歩み",
@@ -637,7 +635,7 @@ const PortfolioHome = () => {
 
   return (
     <div
-      className={`min-h-screen relative overflow-hidden transition-colors duration-300 ${dark ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white" : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"}`}
+      className={`min-h-screen relative overflow-hidden transition-colors duration-300 ${dark ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900 text-white" : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"}`}
     >
       {/* Animated Background */}
       <div className="fixed inset-0 opacity-30 pointer-events-none">
@@ -664,7 +662,7 @@ const PortfolioHome = () => {
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
-            <div className="text-2xl font-bold bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
+            <div className="text-2xl font-bold bg-linear-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
               <Sparkles className="inline mb-1" size={20} /> SAHA
             </div>
 
@@ -674,7 +672,7 @@ const PortfolioHome = () => {
                   <button
                     key={item.name}
                     onClick={() => scrollToSection(item.name)}
-                    className={`px-3 py-2 text-xs font-medium rounded-lg transition-all ${activeSection === item.name ? "bg-gradient-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/50" : dark ? "text-gray-200 hover:text-white hover:bg-white/10" : "text-gray-800 hover:text-purple-600 hover:bg-purple-50"}`}
+                    className={`px-3 py-2 text-xs font-medium rounded-lg transition-all ${activeSection === item.name ? "bg-linear-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/50" : dark ? "text-gray-200 hover:text-white hover:bg-white/10" : "text-gray-800 hover:text-purple-600 hover:bg-purple-50"}`}
                   >
                     {navLabel(item.name)}
                   </button>
@@ -697,7 +695,7 @@ const PortfolioHome = () => {
                   <Link
                     href="/dashboard"
                     prefetch={true}
-                    className="px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+                    className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
                   >
                     <LayoutDashboard size={16} /> {t.navDashboard}
                   </Link>
@@ -712,7 +710,7 @@ const PortfolioHome = () => {
                 <Link
                   href="/login"
                   prefetch={true}
-                  className="px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+                  className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
                 >
                   <LogIn size={16} /> {t.navLogin}
                 </Link>
@@ -770,7 +768,7 @@ const PortfolioHome = () => {
                           scrollToSection(item.name);
                           setIsMenuOpen(false);
                         }}
-                        className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-all ${activeSection === item.name ? (dark ? "bg-gradient-to-r from-purple-500/20 to-pink-500/20 text-purple-400 border border-purple-500/30" : "bg-gradient-to-r from-purple-500/10 to-pink-500/10 text-purple-600 border border-purple-500/20") : dark ? "text-gray-200 hover:bg-gray-800" : "text-gray-700 hover:bg-gray-100"}`}
+                        className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-all ${activeSection === item.name ? (dark ? "bg-linear-to-r from-purple-500/20 to-pink-500/20 text-purple-400 border border-purple-500/30" : "bg-linear-to-r from-purple-500/10 to-pink-500/10 text-purple-600 border border-purple-500/20") : dark ? "text-gray-200 hover:bg-gray-800" : "text-gray-700 hover:bg-gray-100"}`}
                       >
                         {navLabel(item.name)}
                       </button>
@@ -797,7 +795,7 @@ const PortfolioHome = () => {
                     href="/dashboard"
                     prefetch={true}
                     onClick={() => setIsMenuOpen(false)}
-                    className="flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+                    className="flex items-center justify-center gap-2 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
                   >
                     <LayoutDashboard size={18} /> {t.navDashboard}
                   </Link>
@@ -816,7 +814,7 @@ const PortfolioHome = () => {
                   href="/login"
                   prefetch={true}
                   onClick={() => setIsMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 w-full py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+                  className="flex items-center justify-center gap-2 w-full py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
                 >
                   <LogIn size={18} /> Admin Login
                 </Link>
@@ -847,13 +845,13 @@ const PortfolioHome = () => {
               >
                 {t.heroHiIm}
               </span>
-              <span className="block bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
+              <span className="block bg-linear-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
                 {t.name}
               </span>
             </h1>
 
             <div className="flex items-center gap-3">
-              <div className="h-1 w-12 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full" />
+              <div className="h-1 w-12 bg-linear-to-r from-purple-500 to-pink-600 rounded-full" />
               <h2
                 className={`text-3xl md:text-4xl font-semibold ${dark ? "text-gray-300" : "text-gray-700"}`}
               >
@@ -875,7 +873,7 @@ const PortfolioHome = () => {
                 rel="noopener noreferrer"
                 download="Saha_Jewel_Resume.pdf"
               >
-                <button className="group px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
+                <button className="group px-8 py-4 bg-linear-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
                   <Download size={20} className="group-hover:animate-bounce" />
                   {t.downloadJapaneseResume}
                   <ArrowRight
@@ -891,7 +889,7 @@ const PortfolioHome = () => {
                 rel="noopener noreferrer"
                 download="Saha_Jewel_Resume.pdf"
               >
-                <button className="group px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
+                <button className="group px-8 py-4 bg-linear-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
                   <Download size={20} className="group-hover:animate-bounce" />
                   {t.downloadJapaneseWorkHistory}
                   <ArrowRight
@@ -907,7 +905,7 @@ const PortfolioHome = () => {
                 rel="noopener noreferrer"
                 download="Saha_Jewel_Resume.pdf"
               >
-                <button className="group px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
+                <button className="group px-8 py-4 bg-linear-to-r from-purple-500 to-pink-600 rounded-full font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center gap-2">
                   <Download size={20} className="group-hover:animate-bounce" />
                   {t.downloadEnglishResume}
                   <ArrowRight
@@ -1015,7 +1013,7 @@ const PortfolioHome = () => {
                   className={`absolute top-1/2 right-0 w-4 h-4 rounded-full -translate-y-1/2 shadow-lg ${dark ? "bg-blue-500 shadow-blue-500/50" : "bg-blue-300 shadow-blue-300/50"}`}
                 />
               </div>
-              <div className="absolute inset-8 rounded-full bg-gradient-to-br from-purple-500 via-pink-500 to-red-500 p-1 animate-pulse-slow">
+              <div className="absolute inset-8 rounded-full bg-linear-to-br from-purple-500 via-pink-500 to-red-500 p-1 animate-pulse-slow">
                 <div
                   className={`w-full h-full rounded-full flex items-center justify-center overflow-hidden border-4 ${dark ? "bg-slate-900 border-slate-900" : "bg-white border-white"}`}
                 >
@@ -1048,7 +1046,7 @@ const PortfolioHome = () => {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-5xl md:text-6xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                 {t.aboutTitle}
               </span>
             </h2>
@@ -1111,7 +1109,7 @@ const PortfolioHome = () => {
                   className={`group p-6 rounded-2xl border transition-all hover:scale-105 ${dark ? "bg-slate-800/50 backdrop-blur-sm border-purple-500/20 hover:border-purple-500/50" : "bg-white/50 backdrop-blur-sm border-purple-200 hover:border-purple-300"}`}
                 >
                   <div
-                    className={`w-12 h-12 bg-gradient-to-br ${item.color} rounded-xl flex items-center justify-center mb-4 group-hover:rotate-12 transition-transform`}
+                    className={`w-12 h-12 bg-linear-to-br ${item.color} rounded-xl flex items-center justify-center mb-4 group-hover:rotate-12 transition-transform`}
                   >
                     <item.icon className="text-white" size={24} />
                   </div>
@@ -1158,7 +1156,7 @@ const PortfolioHome = () => {
         <div className="max-w-6xl mx-auto w-full">
           <div className="text-center mb-12">
             <h2 className="text-5xl md:text-6xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                 {t.skillsTitle}
               </span>
             </h2>
@@ -1193,7 +1191,7 @@ const PortfolioHome = () => {
                   className={`relative h-3 rounded-full overflow-hidden ${dark ? "bg-slate-900" : "bg-gray-200"}`}
                 >
                   <div
-                    className="absolute inset-y-0 left-0 bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 rounded-full transition-all duration-1000 ease-out group-hover:shadow-lg group-hover:shadow-purple-500/50"
+                    className="absolute inset-y-0 left-0 bg-linear-to-r from-purple-500 via-pink-500 to-red-500 rounded-full transition-all duration-1000 ease-out group-hover:shadow-lg group-hover:shadow-purple-500/50"
                     style={{
                       width:
                         skill.level === "Expert"
@@ -1247,10 +1245,10 @@ const PortfolioHome = () => {
             ].map((category, index) => (
               <div
                 key={index}
-                className={`bg-gradient-to-br ${category.color} p-6 rounded-2xl backdrop-blur-sm border ${category.border} hover:scale-105 transition-all`}
+                className={`bg-linear-to-br ${category.color} p-6 rounded-2xl backdrop-blur-sm border ${category.border} hover:scale-105 transition-all`}
               >
                 <h3 className="text-2xl font-bold mb-4 flex items-center gap-2">
-                  <span className="w-2 h-2 bg-gradient-to-r from-purple-400 to-pink-600 rounded-full" />
+                  <span className="w-2 h-2 bg-linear-to-r from-purple-400 to-pink-600 rounded-full" />
                   {category.title}
                 </h3>
                 <div className="flex flex-wrap gap-2">
@@ -1277,7 +1275,7 @@ const PortfolioHome = () => {
         <div className="max-w-5xl mx-auto w-full">
           <div className="text-center mb-12">
             <h2 className="text-5xl md:text-6xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                 {t.journeyTitle}
               </span>
             </h2>
@@ -1290,14 +1288,14 @@ const PortfolioHome = () => {
             {journey.map((item, index) => (
               <div key={index} className="group relative">
                 {index < journey.length - 1 && (
-                  <div className="hidden md:block absolute left-8 top-20 w-0.5 h-full bg-gradient-to-b from-purple-500 to-transparent" />
+                  <div className="hidden md:block absolute left-8 top-20 w-0.5 h-full bg-linear-to-b from-purple-500 to-transparent" />
                 )}
                 <div
                   className={`rounded-2xl border p-8 transition-all hover:shadow-xl ${dark ? "bg-slate-800/50 backdrop-blur-sm border-purple-500/20 hover:border-purple-500/50 hover:shadow-purple-500/10" : "bg-white/50 backdrop-blur-sm border-purple-200 hover:border-purple-300 hover:shadow-purple-200/10"}`}
                 >
                   <div className="flex flex-col md:flex-row gap-6">
-                    <div className="flex-shrink-0">
-                      <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
+                    <div className="shrink-0">
+                      <div className="w-16 h-16 bg-linear-to-br from-purple-500 to-pink-600 rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform">
                         {item.type === "education" ? (
                           <GraduationCap className="text-white" size={30} />
                         ) : (
@@ -1404,7 +1402,7 @@ const PortfolioHome = () => {
         <div className="max-w-7xl mx-auto w-full">
           <div className="text-center mb-12">
             <h2 className="text-5xl md:text-6xl font-bold mb-4">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                 {t.projectsTitle}
               </span>
             </h2>
@@ -1447,10 +1445,10 @@ const PortfolioHome = () => {
                       loading="lazy"
                     />
                     <div
-                      className={`absolute inset-0 bg-gradient-to-t opacity-80 ${dark ? "from-slate-900 via-slate-900/50 to-transparent" : "from-white via-white/50 to-transparent"}`}
+                      className={`absolute inset-0 bg-linear-to-t opacity-80 ${dark ? "from-slate-900 via-slate-900/50 to-transparent" : "from-white via-white/50 to-transparent"}`}
                     />
                     {project.featured && (
-                      <div className="absolute top-4 right-4 px-3 py-1 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-full text-xs font-bold text-white flex items-center gap-1">
+                      <div className="absolute top-4 right-4 px-3 py-1 bg-linear-to-r from-yellow-500 to-orange-500 rounded-full text-xs font-bold text-white flex items-center gap-1">
                         <Star size={12} fill="white" /> Featured
                       </div>
                     )}
@@ -1498,7 +1496,7 @@ const PortfolioHome = () => {
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 px-4 py-2.5 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg text-sm font-semibold text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group"
+                          className="flex-1 px-4 py-2.5 bg-linear-to-r from-purple-500 to-pink-600 rounded-lg text-sm font-semibold text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group"
                         >
                           <ExternalLink
                             size={16}
@@ -1548,7 +1546,7 @@ const PortfolioHome = () => {
           <div className="max-w-7xl mx-auto w-full">
             <div className="text-center mb-12">
               <h2 className="text-5xl md:text-6xl font-bold mb-4">
-                <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+                <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                   {t.latest}
                 </span>
               </h2>
@@ -1591,7 +1589,7 @@ const PortfolioHome = () => {
                         loading="lazy"
                       />
                       <div
-                        className={`absolute inset-0 bg-gradient-to-t opacity-80 ${dark ? "from-slate-900 via-slate-900/50 to-transparent" : "from-white via-white/50 to-transparent"}`}
+                        className={`absolute inset-0 bg-linear-to-t opacity-80 ${dark ? "from-slate-900 via-slate-900/50 to-transparent" : "from-white via-white/50 to-transparent"}`}
                       />
                     </div>
                     <div className="p-6 space-y-4 flex-grow flex flex-col">
@@ -1687,7 +1685,7 @@ const PortfolioHome = () => {
         <div className="max-w-4xl mx-auto w-full text-center">
           <div className="mb-12">
             <h2 className="text-5xl md:text-6xl font-bold mb-6">
-              <span className="bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent">
                 {t.contactTitle}
               </span>
             </h2>
@@ -1734,7 +1732,7 @@ const PortfolioHome = () => {
                 className={`group p-8 rounded-2xl border transition-all hover:scale-105 hover:shadow-xl ${dark ? "bg-slate-800/50 backdrop-blur-sm border-purple-500/20 hover:border-purple-500/50 hover:shadow-purple-500/10" : "bg-white/50 backdrop-blur-sm border-purple-200 hover:border-purple-300 hover:shadow-purple-200/10"}`}
               >
                 <div
-                  className={`w-16 h-16 bg-gradient-to-br ${contact.color} rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform`}
+                  className={`w-16 h-16 bg-linear-to-br ${contact.color} rounded-xl flex items-center justify-center mx-auto mb-4 group-hover:rotate-12 transition-transform`}
                 >
                   <contact.icon className="text-white" size={32} />
                 </div>
@@ -1782,7 +1780,7 @@ const PortfolioHome = () => {
               />
               <button
                 type="submit"
-                className="w-full px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center justify-center gap-2"
+                className="w-full px-8 py-4 bg-linear-to-r from-purple-500 to-pink-600 rounded-lg font-semibold text-white hover:shadow-2xl hover:shadow-purple-500/50 transition-all transform hover:scale-105 flex items-center justify-center gap-2"
               >
                 {t.formSend} <ArrowRight size={20} />
               </button>
@@ -1805,7 +1803,7 @@ const PortfolioHome = () => {
         <div className="max-w-7xl mx-auto px-4">
           <div className="grid md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h3 className="text-2xl font-bold bg-gradient-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent mb-4">
+              <h3 className="text-2xl font-bold bg-linear-to-r from-purple-400 to-pink-600 bg-clip-text text-transparent mb-4">
                 Portfolio
               </h3>
               <p
