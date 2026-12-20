@@ -60,8 +60,8 @@ const Navbar = ({}: NavbarProps) => {
           : "bg-transparent"
       },{ ${
         theme === "dark"
-          ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
-          : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
+          ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
+          : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -69,7 +69,7 @@ const Navbar = ({}: NavbarProps) => {
           {/* Logo */}
           <Link
             href="/"
-            className="text-2xl font-bold bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse"
+            className="text-2xl font-bold bg-linear-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse"
           >
             <Sparkles className="inline mb-1" size={20} /> Saha Jewel Kumar
           </Link>
@@ -88,10 +88,10 @@ const Navbar = ({}: NavbarProps) => {
                   href={item.href}
                   className={`px-3 py-2 text-xs font-medium rounded-lg transition-all ${
                     isActive
-                      ? "bg-gradient-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/50"
+                      ? "bg-linear-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/50"
                       : theme === "dark"
-                      ? "text-white hover:text-white hover:bg-white/10"
-                      : "text-gray-800 hover:text-purple-600 hover:bg-purple-50"
+                        ? "text-white hover:text-white hover:bg-white/10"
+                        : "text-gray-800 hover:text-purple-600 hover:bg-purple-50"
                   }`}
                 >
                   {item.name}
@@ -103,32 +103,35 @@ const Navbar = ({}: NavbarProps) => {
             <div className="h-6 w-px bg-gray-300 dark:bg-gray-600 mx-2"></div>
 
             {/* Login / Dashboard Button */}
-            {session ? (
-              <div className="flex items-center gap-2">
-                <Link
-                  href="/dashboard"
-                  className="px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
-                >
-                  <LayoutDashboard size={16} />
-                  Dashboard
-                </Link>
-                <button
-                  onClick={() => signOut()}
-                  className="px-4 py-2 border border-red-500 text-red-500 hover:bg-red-500 hover:text-white rounded-lg font-semibold transition-all flex items-center gap-2"
-                >
-                  <LogOut size={16} />
-                  Logout
-                </button>
-              </div>
-            ) : (
-              <Link
-                href="/login"
-                className="px-4 py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
-              >
-                <LogIn size={16} />
-                Login
-              </Link>
-            )}
+            {
+              session && (
+                <div className="flex items-center gap-2">
+                  <Link
+                    href="/dashboard"
+                    className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+                  >
+                    <LayoutDashboard size={16} />
+                    Dashboard
+                  </Link>
+                  <button
+                    onClick={() => signOut()}
+                    className="px-4 py-2 border border-red-500 text-red-500 hover:bg-red-500 hover:text-white rounded-lg font-semibold transition-all flex items-center gap-2"
+                  >
+                    <LogOut size={16} />
+                    Logout
+                  </button>
+                </div>
+              )
+              //  : (
+              //   <Link
+              //     href="/login"
+              //     className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+              //   >
+              //     <LogIn size={16} />
+              //     Login
+              //   </Link>
+              // )
+            }
 
             {/* Theme Toggle */}
             <button
@@ -171,7 +174,7 @@ const Navbar = ({}: NavbarProps) => {
       {/* Mobile Menu */}
       {isMenuOpen && (
         <div
-          className={`xl:hidden fixed inset-0 top-16 z-[9998] flex flex-col ${
+          className={`xl:hidden fixed inset-0 top-16 z-9998 flex flex-col ${
             theme === "dark"
               ? "bg-[#3A1C61] text-white"
               : "bg-white text-gray-900"
@@ -195,11 +198,11 @@ const Navbar = ({}: NavbarProps) => {
                     className={`w-full text-left px-4 py-3 rounded-xl text-base font-medium transition-all ${
                       isActive
                         ? theme === "dark"
-                          ? "bg-gradient-to-r from-purple-500/20 to-pink-500/20 text-purple-400 border border-purple-500/30"
-                          : "bg-gradient-to-r from-purple-500/10 to-pink-500/10 text-purple-600 border border-purple-500/20"
+                          ? "bg-linear-to-r from-purple-500/20 to-pink-500/20 text-purple-400 border border-purple-500/30"
+                          : "bg-linear-to-r from-purple-500/10 to-pink-500/10 text-purple-600 border border-purple-500/20"
                         : theme === "dark"
-                        ? "text-gray-200 hover:bg-gray-800"
-                        : "text-gray-700 hover:bg-gray-100"
+                          ? "text-gray-200 hover:bg-gray-800"
+                          : "text-gray-700 hover:bg-gray-100"
                     }`}
                   >
                     {item.name}
@@ -217,37 +220,40 @@ const Navbar = ({}: NavbarProps) => {
                 : "border-gray-200 bg-white"
             }`}
           >
-            {session ? (
-              <div className="grid grid-cols-2 gap-3">
-                <Link
-                  href="/dashboard"
-                  onClick={() => setIsMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
-                >
-                  <LayoutDashboard size={18} />
-                  Dashboard
-                </Link>
-                <button
-                  onClick={() => {
-                    signOut();
-                    setIsMenuOpen(false);
-                  }}
-                  className="flex items-center justify-center gap-2 py-3 border border-red-500/50 text-red-500 hover:bg-red-500 hover:text-white rounded-xl font-semibold transition-all"
-                >
-                  <LogOut size={18} />
-                  Logout
-                </button>
-              </div>
-            ) : (
-              <Link
-                href="/login"
-                onClick={() => setIsMenuOpen(false)}
-                className="flex items-center justify-center gap-2 w-full py-3 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
-              >
-                <LogIn size={18} />
-                Admin Login
-              </Link>
-            )}
+            {
+              session && (
+                <div className="grid grid-cols-2 gap-3">
+                  <Link
+                    href="/dashboard"
+                    onClick={() => setIsMenuOpen(false)}
+                    className="flex items-center justify-center gap-2 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+                  >
+                    <LayoutDashboard size={18} />
+                    Dashboard
+                  </Link>
+                  <button
+                    onClick={() => {
+                      signOut();
+                      setIsMenuOpen(false);
+                    }}
+                    className="flex items-center justify-center gap-2 py-3 border border-red-500/50 text-red-500 hover:bg-red-500 hover:text-white rounded-xl font-semibold transition-all"
+                  >
+                    <LogOut size={18} />
+                    Logout
+                  </button>
+                </div>
+              )
+              // : (
+              //   <Link
+              //     href="/login"
+              //     onClick={() => setIsMenuOpen(false)}
+              //     className="flex items-center justify-center gap-2 w-full py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+              //   >
+              //     <LogIn size={18} />
+              //     Admin Login
+              //   </Link>
+              // )
+            }
           </div>
         </div>
       )}

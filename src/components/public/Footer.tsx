@@ -96,7 +96,7 @@ const Footer = ({ onScrollToSection }: FooterProps) => {
                 },
                 {
                   icon: Mail,
-                  href: "mailto:jewelsaha072@email.com",
+                  href: "mailto:jewelsaha072@gmail.com",
                   label: "Email",
                 },
               ].map((social, index) => (
@@ -134,7 +134,7 @@ const Footer = ({ onScrollToSection }: FooterProps) => {
               : "border-purple-200 text-gray-600"
           }`}
         >
-          <p>© 2026 saha jewel kumar. All rights reserved.</p>
+          <p>© 2027 saha jewel kumar. All rights reserved.</p>
         </div>
       </div>
     </footer>

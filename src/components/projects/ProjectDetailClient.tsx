@@ -78,8 +78,8 @@ export default function ProjectDetailClient({
       <div
         className={`min-h-screen flex items-center justify-center ${
           currentTheme === "dark"
-            ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900"
-            : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50"
+            ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900"
+            : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50"
         }`}
       >
         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-500"></div>
@@ -97,8 +97,8 @@ export default function ProjectDetailClient({
       <div
         className={`min-h-screen relative overflow-hidden transition-colors duration-300 ${
           currentTheme === "dark"
-            ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
-            : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
+            ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
+            : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
         }`}
       >
         <div className="fixed inset-0 opacity-30 pointer-events-none">
@@ -133,13 +133,13 @@ export default function ProjectDetailClient({
             </Link>
 
             <div className="text-center">
-              <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-2xl mb-6">
+              <div className="inline-flex items-center justify-center w-20 h-20 bg-linear-to-r from-purple-500/10 to-pink-500/10 rounded-2xl mb-6">
                 <Rocket
                   className="text-purple-600 dark:text-purple-400"
                   size={32}
                 />
               </div>
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
+              <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-linear-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
                 Project Details
               </h1>
               <p
@@ -174,13 +174,13 @@ export default function ProjectDetailClient({
               />
               {project.featured && (
                 <div className="absolute top-4 right-4">
-                  <span className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-yellow-500 to-amber-600 text-white text-sm rounded-full shadow-lg font-bold">
+                  <span className="inline-flex items-center gap-2 px-4 py-2 bg-linear-to-r from-yellow-500 to-amber-600 text-white text-sm rounded-full shadow-lg font-bold">
                     <Star size={16} fill="white" />
                     Featured Project
                   </span>
                 </div>
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-6 right-6">
                 <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
                   {project.title}
@@ -271,7 +271,7 @@ export default function ProjectDetailClient({
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg text-white font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group min-w-[200px]"
+                      className="flex-1 px-6 py-3 bg-linear-to-r from-purple-500 to-pink-600 rounded-lg text-white font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group min-w-50"
                     >
                       <Globe size={18} />
                       Live Demo
@@ -283,7 +283,7 @@ export default function ProjectDetailClient({
                   ) : (
                     <button
                       disabled
-                      className="flex-1 px-6 py-3 bg-gradient-to-r from-gray-400 to-gray-500 rounded-lg text-white font-semibold cursor-not-allowed flex items-center justify-center gap-2 group min-w-[200px] opacity-60"
+                      className="flex-1 px-6 py-3 bg-linear-to-r from-gray-400 to-gray-500 rounded-lg text-white font-semibold cursor-not-allowed flex items-center justify-center gap-2 group min-w-50 opacity-60"
                     >
                       <Globe size={18} />
                       Live Demo Not Available
@@ -294,7 +294,7 @@ export default function ProjectDetailClient({
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`flex-1 px-6 py-3 rounded-lg font-semibold transition-all flex items-center justify-center gap-2 group min-w-[200px] ${
+                      className={`flex-1 px-6 py-3 rounded-lg font-semibold transition-all flex items-center justify-center gap-2 group min-w-50 ${
                         currentTheme === "dark"
                           ? "border border-purple-500 text-white hover:bg-purple-500/10"
                           : "border border-purple-300 text-gray-700 hover:bg-purple-50"
@@ -306,7 +306,7 @@ export default function ProjectDetailClient({
                   ) : (
                     <button
                       disabled
-                      className={`flex-1 px-6 py-3 rounded-lg font-semibold cursor-not-allowed flex items-center justify-center gap-2 group min-w-[200px] opacity-60 ${
+                      className={`flex-1 px-6 py-3 rounded-lg font-semibold cursor-not-allowed flex items-center justify-center gap-2 group min-w-50 opacity-60 ${
                         currentTheme === "dark"
                           ? "border border-gray-600 text-gray-400"
                           : "border border-gray-300 text-gray-500"

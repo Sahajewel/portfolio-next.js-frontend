@@ -65,11 +65,6 @@ import LanguageToggle from "@/components/LanguageToggle";
 
 const BLOGS_ENABLED = true; // 35+ real posts confirmed — back on
 
-interface MousePosition {
-  x: number;
-  y: number;
-}
-
 type SkillLevel = "Beginner" | "Intermediate" | "Advanced" | "Expert";
 
 interface Skill {
@@ -132,11 +127,11 @@ const T = {
     aboutTitle: "About Me",
     aboutSub: "Get to know me better",
     aboutIntro:
-      "👋 Hello! I'm a Full Stack Developer who transitioned from civil engineering to web development, focused on building web applications that solve real problems in daily life in Japan.",
+      "👋 Hello! I transitioned from civil engineering to web development and I'm currently looking for a Junior Web Engineer role in Japan. I'm based in Saitama and available to work in Tokyo, focused on building web applications that solve real problems in daily life in Japan.",
     aboutP2Pre: "I started learning programming in",
     aboutP2Years: "2023,",
     aboutP2Post:
-      "and while working full-time, I have been studying through self-learning and an online school — handling everything from requirements and design to implementation, testing, and deployment in my personal projects.",
+      "and while working full-time at a printing company, I have been studying through self-learning and an online school — handling everything from requirements and design to implementation, testing, and deployment in my personal projects.",
     aboutP3Pre: "My core stack is",
     aboutP3Stack: "React / Next.js and TypeScript",
     aboutP3Post:
@@ -167,10 +162,9 @@ const T = {
     navLogin: "Login",
     // Hero stats
     statStackFocus: "Stack Focus",
-    statStackFocusValue:
-      "MERN Stack • Next.js • TypeScript • Prisma • PostgreSQL",
-    statExperience: "Experience",
-    statExperienceValue: "3 Years",
+    statStackFocusValue: "React • Next.js • TypeScript ",
+    statExperience: "Learning Since",
+    statExperienceValue: "2023",
     statProjects: "Projects",
     statProjectsValue: "10+ Completed",
     // About mini cards
@@ -226,15 +220,15 @@ const T = {
     aboutTitle: "自己紹介",
     aboutSub: "私についてもっと知る",
     aboutIntro:
-      "👋 こんにちは！土木エンジニアからWeb開発へ転向したフルスタックデベロッパーです。日本で暮らす人々の実際の課題を解決するWebアプリケーションづくりに力を入れています。",
+      "👋 こんにちは！土木エンジニアからWeb開発へ転向し、現在は日本でジュニアWebエンジニアとして転職活動中です。埼玉県に在住しており、東京都内での勤務も可能です。日本で暮らす人々の実際の課題を解決するWebアプリケーションづくりに力を入れています。",
     aboutP2Pre: "プログラミングを学び始めたのは",
     aboutP2Years: "2023年からで、",
     aboutP2Post:
-      "本業と両立しながら独学とオンラインスクールで学び、要件整理から設計・実装・テスト・デプロイまで一貫して個人開発を行ってきました。",
+      "印刷会社での本業と両立しながら、独学とオンラインスクールで学んできました。要件整理から設計・実装・テスト・デプロイまで、一貫して個人開発を行っています。",
     aboutP3Pre: "中心としている技術は",
     aboutP3Stack: "React / Next.js と TypeScript",
     aboutP3Post:
-      "で、PrismaとPostgreSQLを用いたバックエンド、認証・権限管理、リアルタイム通知まで含めたフルスタック開発が得意です。代表作は外国人向け賃貸プラットフォーム「Anshin Stay」と高齢者見守りアプリ「Mimamori」です。",
+      "で、PrismaとPostgreSQLを用いたバックエンド、認証・権限管理、リアルタイム通知まで含めたフルスタック開発を行ってきました。代表作は、外国人向け賃貸プラットフォーム「Anshin Stay」と高齢者見守りアプリ「Mimamori」です。",
     aboutQuote:
       "💡「作るだけでなく、使う人の暮らしまで考える」— 現職で培った正確性と段取り力を、開発でも大切にしています。",
     skillsTitle: "スキル＆専門技術",
@@ -260,13 +254,12 @@ const T = {
     navLogout: "ログアウト",
     navLogin: "ログイン",
     // Hero stats
-    statStackFocus: "得意技術",
-    statStackFocusValue:
-      "MERNスタック・Next.js・TypeScript・Prisma・PostgreSQL",
-    statExperience: "経験年数",
-    statExperienceValue: "3年",
-    statProjects: "プロジェクト数",
-    statProjectsValue: "10件以上完成",
+    statStackFocus: "技術スタック",
+    statStackFocusValue: "React・Next.js・TypeScript",
+    statExperience: "学習開始",
+    statExperienceValue: "2023年",
+    statProjects: "プ制作プロジェクト",
+    statProjectsValue: "10件以上",
     // About mini cards
     cardCleanCodeTitle: "クリーンコード",
     cardCleanCodeDesc: "保守しやすくスケーラブルなコードを書く",
@@ -443,7 +436,7 @@ const philosophyStrip = [
   {
     icon: "📈",
     title: "Continuous Growth",
-    text: "Two years in, still learning something new every day.",
+    text: "Self-studying web development since 2023.",
   },
   {
     icon: "🧩",
@@ -690,31 +683,34 @@ const PortfolioHome = () => {
 
               <div className="h-6 w-px bg-gray-300 dark:bg-gray-600 mx-2" />
 
-              {session ? (
-                <div className="flex items-center gap-2">
-                  <Link
-                    href="/dashboard"
-                    prefetch={true}
-                    className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
-                  >
-                    <LayoutDashboard size={16} /> {t.navDashboard}
-                  </Link>
-                  <button
-                    onClick={() => signOut()}
-                    className="px-4 py-2 border border-red-500 text-red-500 hover:bg-red-500 hover:text-white rounded-lg font-semibold transition-all flex items-center gap-2"
-                  >
-                    <LogOut size={16} /> {t.navLogout}
-                  </button>
-                </div>
-              ) : (
-                <Link
-                  href="/login"
-                  prefetch={true}
-                  className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
-                >
-                  <LogIn size={16} /> {t.navLogin}
-                </Link>
-              )}
+              {
+                session && (
+                  <div className="flex items-center gap-2">
+                    <Link
+                      href="/dashboard"
+                      prefetch={true}
+                      className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+                    >
+                      <LayoutDashboard size={16} /> {t.navDashboard}
+                    </Link>
+                    <button
+                      onClick={() => signOut()}
+                      className="px-4 py-2 border border-red-500 text-red-500 hover:bg-red-500 hover:text-white rounded-lg font-semibold transition-all flex items-center gap-2"
+                    >
+                      <LogOut size={16} /> {t.navLogout}
+                    </button>
+                  </div>
+                )
+                //  : (
+                //   <Link
+                //     href="/login"
+                //     prefetch={true}
+                //     className="px-4 py-2 bg-linear-to-r from-purple-500 to-pink-600 text-white rounded-lg font-semibold hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center gap-2"
+                //   >
+                //     <LogIn size={16} /> {t.navLogin}
+                //   </Link>
+                // )
+              }
 
               <LanguageToggle dark={dark} />
 
@@ -789,36 +785,39 @@ const PortfolioHome = () => {
             <div
               className={`p-4 border-t ${dark ? "border-gray-800 bg-slate-900" : "border-gray-200 bg-white"}`}
             >
-              {session ? (
-                <div className="grid grid-cols-2 gap-3">
-                  <Link
-                    href="/dashboard"
-                    prefetch={true}
-                    onClick={() => setIsMenuOpen(false)}
-                    className="flex items-center justify-center gap-2 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
-                  >
-                    <LayoutDashboard size={18} /> {t.navDashboard}
-                  </Link>
-                  <button
-                    onClick={() => {
-                      signOut();
-                      setIsMenuOpen(false);
-                    }}
-                    className="flex items-center justify-center gap-2 py-3 border border-red-500/50 text-red-500 hover:bg-red-500 hover:text-white rounded-xl font-semibold transition-all"
-                  >
-                    <LogOut size={18} /> {t.navLogout}
-                  </button>
-                </div>
-              ) : (
-                <Link
-                  href="/login"
-                  prefetch={true}
-                  onClick={() => setIsMenuOpen(false)}
-                  className="flex items-center justify-center gap-2 w-full py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
-                >
-                  <LogIn size={18} /> Admin Login
-                </Link>
-              )}
+              {
+                session && (
+                  <div className="grid grid-cols-2 gap-3">
+                    <Link
+                      href="/dashboard"
+                      prefetch={true}
+                      onClick={() => setIsMenuOpen(false)}
+                      className="flex items-center justify-center gap-2 py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+                    >
+                      <LayoutDashboard size={18} /> {t.navDashboard}
+                    </Link>
+                    <button
+                      onClick={() => {
+                        signOut();
+                        setIsMenuOpen(false);
+                      }}
+                      className="flex items-center justify-center gap-2 py-3 border border-red-500/50 text-red-500 hover:bg-red-500 hover:text-white rounded-xl font-semibold transition-all"
+                    >
+                      <LogOut size={18} /> {t.navLogout}
+                    </button>
+                  </div>
+                )
+                // : (
+                //   <Link
+                //     href="/login"
+                //     prefetch={true}
+                //     onClick={() => setIsMenuOpen(false)}
+                //     className="flex items-center justify-center gap-2 w-full py-3 bg-linear-to-r from-purple-600 to-pink-600 text-white rounded-xl font-semibold shadow-lg shadow-purple-500/20"
+                //   >
+                //     <LogIn size={18} /> Admin Login
+                //   </Link>
+                // )
+              }
             </div>
           </div>
         )}
@@ -936,7 +935,7 @@ const PortfolioHome = () => {
                 },
                 {
                   icon: Mail,
-                  href: "mailto:jewelsaha072@email.com",
+                  href: "mailto:jewelsaha072@gmail.com",
                   color: dark ? "hover:bg-pink-600" : "hover:bg-pink-100",
                 },
               ].map((social, index) => (
@@ -1701,8 +1700,8 @@ const PortfolioHome = () => {
               {
                 icon: Mail,
                 title: t.contactEmail,
-                value: "jewelsaha072@email.com",
-                href: "mailto:jewelsaha072@email.com",
+                value: "jewelsaha072@gmail.com",
+                href: "mailto:jewelsaha072@gmail.com",
                 color: "from-purple-500 to-purple-600",
               },
               {
@@ -1842,7 +1841,7 @@ const PortfolioHome = () => {
                     icon: Linkedin,
                     href: "https://www.linkedin.com/in/sahajewelkumar",
                   },
-                  { icon: Mail, href: "mailto:jewelsaha072@email.com" },
+                  { icon: Mail, href: "mailto:jewelsaha072@gmail.com" },
                 ].map((social, index) => (
                   <a
                     key={index}

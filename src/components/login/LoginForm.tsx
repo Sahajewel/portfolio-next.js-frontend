@@ -77,8 +77,8 @@ export default function LoginForm() {
     <div
       className={`min-h-screen flex items-center justify-center transition-colors duration-300 ${
         theme === "dark"
-          ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900"
-          : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50"
+          ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900"
+          : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50"
       }`}
     >
       {/* Animated Background */}
@@ -111,11 +111,11 @@ export default function LoginForm() {
         >
           {/* Header */}
           <div className="text-center mb-8">
-            <div className="inline-flex items-center justify-center w-16 h-16 bg-gradient-to-br from-purple-500 via-pink-500 to-red-500 rounded-2xl mb-4 animate-pulse-slow">
+            <div className="inline-flex items-center justify-center w-16 h-16 bg-linear-to-br from-purple-500 via-pink-500 to-red-500 rounded-2xl mb-4 animate-pulse-slow">
               <Sparkles className="text-white" size={32} />
             </div>
             <h1 className="text-3xl font-bold mb-2">
-              <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
+              <span className="bg-linear-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
                 Welcome Back
               </span>
             </h1>
@@ -226,7 +226,7 @@ export default function LoginForm() {
                 loading
                   ? "opacity-70 cursor-not-allowed"
                   : "transform hover:scale-[1.02] hover:shadow-xl"
-              } bg-gradient-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/30`}
+              } bg-linear-to-r from-purple-500 to-pink-600 text-white shadow-lg shadow-purple-500/30`}
             >
               {loading ? (
                 <>

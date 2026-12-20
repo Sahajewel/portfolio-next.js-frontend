@@ -2,11 +2,9 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { projectAPI } from "@/lib/api";
 import { Project } from "@/types";
 import { useTheme } from "next-themes";
 import {
-  ArrowLeft,
   Star,
   Github,
   Globe,
@@ -23,14 +21,12 @@ import { useState, useEffect } from "react";
 import Navbar from "@/components/public/Navbar";
 import Footer from "@/components/public/Footer";
 
-type ProjectCategory = "FULLSTACK" | "HTMLCSSJS" | "HTMLCSS" | "OTHERS";
 interface ProjectsClientProps {
   projects: Project[];
 }
 export default function ProjectsClient({ projects }: ProjectsClientProps) {
   const { theme, systemTheme } = useTheme();
 
-  const [loading, setLoading] = useState(true);
   const [mounted, setMounted] = useState(false);
   const [activeTab, setActiveTab] = useState<string>("all");
 
@@ -99,10 +95,52 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
     },
   ];
 
+  // Category priority: FullStack projects always come first
+  const categoryOrder: Record<string, number> = {
+    FULLSTACK: 0,
+    REACTTAILWINDJS: 1,
+    HTMLCSSJS: 2,
+    HTMLCSS: 3,
+    OTHERS: 4,
+  };
+
+  // Exact order for flagship projects
+  const projectOrder = [
+    "Anshin Stay",
+    "Mimamori",
+    "Events & Activities",
+    "Ride Management",
+    "Minimal Library",
+    "Fitness Center",
+    "Book Library",
+    "Visa Processing",
+  ];
+
+  const getProjectRank = (project: Project) => {
+    const index = projectOrder.findIndex((name) =>
+      project.title.toLowerCase().includes(name.toLowerCase()),
+    );
+    return index === -1 ? 999 : index;
+  };
+
+  const sortedProjects = [...projects].sort((a, b) => {
+    // 1. Flagship order first
+    const rankDiff = getProjectRank(a) - getProjectRank(b);
+    if (rankDiff !== 0) return rankDiff;
+
+    // 2. Then category: FullStack before frontend-only
+    const categoryDiff =
+      (categoryOrder[a.category] ?? 99) - (categoryOrder[b.category] ?? 99);
+    if (categoryDiff !== 0) return categoryDiff;
+
+    // 3. Featured before non-featured
+    return Number(b.featured) - Number(a.featured);
+  });
+
   const filteredProjects =
     activeTab === "all"
-      ? projects
-      : projects.filter((project) => project.category === activeTab);
+      ? sortedProjects
+      : sortedProjects.filter((project) => project.category === activeTab);
 
   if (!mounted) {
     return null;
@@ -113,8 +151,8 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
   //       <div
   //         className={`min-h-screen flex items-center justify-center ${
   //           currentTheme === "dark"
-  //             ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900"
-  //             : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50"
+  //             ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900"
+  //             : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50"
   //         }`}
   //       >
   //         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-purple-500"></div>
@@ -128,8 +166,8 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
       <div
         className={`min-h-screen pt-20 relative overflow-hidden transition-colors duration-300 ${
           currentTheme === "dark"
-            ? "bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
-            : "bg-gradient-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
+            ? "bg-linear-to-br from-slate-900 via-purple-900 to-slate-900 text-white"
+            : "bg-linear-to-br from-slate-50 via-purple-50 to-slate-50 text-gray-900"
         }`}
       >
         {/* Animated Background */}
@@ -155,13 +193,13 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
           {/* Header */}
           <div className="mb-16">
             <div className="text-center">
-              <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-2xl mb-6">
+              <div className="inline-flex items-center justify-center w-20 h-20 bg-linear-to-r from-purple-500/10 to-pink-500/10 rounded-2xl mb-6">
                 <Rocket
                   className="text-purple-600 dark:text-purple-400"
                   size={32}
                 />
               </div>
-              <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
+              <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-linear-to-r from-purple-400 via-pink-500 to-purple-400 bg-clip-text text-transparent animate-pulse">
                 My Projects
               </h1>
               <p
@@ -191,12 +229,12 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
                 >
                   {activeTab === category.id && (
                     <div
-                      className={`absolute inset-0 rounded-xl bg-gradient-to-r ${category.color} opacity-20`}
+                      className={`absolute inset-0 rounded-xl bg-linear-to-r ${category.color} opacity-20`}
                     />
                   )}
 
                   <div
-                    className={`flex items-center justify-center w-10 h-10 rounded-lg bg-gradient-to-r ${category.color} z-10`}
+                    className={`flex items-center justify-center w-10 h-10 rounded-lg bg-linear-to-r ${category.color} z-10`}
                   >
                     <category.icon size={20} className="text-white" />
                   </div>
@@ -221,7 +259,7 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
 
                   {activeTab === category.id && (
                     <div
-                      className={`absolute inset-0 rounded-xl border-2 bg-gradient-to-r ${category.color} opacity-50`}
+                      className={`absolute inset-0 rounded-xl border-2 bg-linear-to-r ${category.color} opacity-50`}
                     />
                   )}
                 </button>
@@ -254,7 +292,7 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
           {/* Projects Grid */}
           {filteredProjects.length === 0 ? (
             <div className="text-center py-12">
-              <div className="w-24 h-24 bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+              <div className="w-24 h-24 bg-linear-to-r from-purple-500/10 to-pink-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
                 <Sparkles
                   className="text-purple-600 dark:text-purple-400"
                   size={40}
@@ -314,7 +352,7 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
                       }`}
                     >
                       {/* Thumbnail Section - Fixed Height */}
-                      <div className="relative w-full h-48 overflow-hidden flex-shrink-0">
+                      <div className="relative w-full h-48 overflow-hidden shrink-0">
                         <Image
                           src={project.thumbnail || "/project-placeholder.jpg"}
                           alt={project.title}
@@ -334,10 +372,10 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
                               project.category === "FULLSTACK"
                                 ? "bg-blue-500/30 text-blue-100 border border-blue-500/50"
                                 : project.category === "HTMLCSSJS"
-                                ? "bg-green-500/30 text-green-100 border border-green-500/50"
-                                : project.category === "HTMLCSS"
-                                ? "bg-orange-500/30 text-orange-100 border border-orange-500/50"
-                                : "bg-gray-500/30 text-gray-100 border border-gray-500/50"
+                                  ? "bg-green-500/30 text-green-100 border border-green-500/50"
+                                  : project.category === "HTMLCSS"
+                                    ? "bg-orange-500/30 text-orange-100 border border-orange-500/50"
+                                    : "bg-gray-500/30 text-gray-100 border border-gray-500/50"
                             }`}
                           >
                             {project.category === "FULLSTACK" && "🚀 FullStack"}
@@ -350,14 +388,14 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
 
                         {project.featured && (
                           <div className="absolute top-3 right-3">
-                            <span className="inline-flex items-center gap-1 px-2 py-1 bg-gradient-to-r from-yellow-500 to-amber-600 text-white text-xs rounded-full font-bold backdrop-blur-sm">
+                            <span className="inline-flex items-center gap-1 px-2 py-1 bg-linear-to-r from-yellow-500 to-amber-600 text-white text-xs rounded-full font-bold backdrop-blur-sm">
                               <Star size={10} fill="white" />
                               Featured
                             </span>
                           </div>
                         )}
 
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
+                        <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent" />
                         <div className="absolute bottom-3 left-3 right-3">
                           <h3 className="text-lg font-bold text-white mb-0.5 line-clamp-1">
                             {project.title}
@@ -369,7 +407,7 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
                       <div className="flex-1 p-5 flex flex-col">
                         {/* Description - Fixed height with ellipsis */}
                         <p
-                          className={`text-sm mb-4 flex-1 min-h-[60px] max-h-[80px] overflow-hidden ${
+                          className={`text-sm mb-4 flex-1 min-h-15 max-h-20 overflow-hidden ${
                             currentTheme === "dark"
                               ? "text-gray-300"
                               : "text-gray-600"
@@ -431,7 +469,7 @@ export default function ProjectsClient({ projects }: ProjectsClientProps) {
                               href={project.liveUrl}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="flex-1 px-3 py-2.5 bg-gradient-to-r from-purple-500 to-pink-600 rounded-lg text-sm font-semibold text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group"
+                              className="flex-1 px-3 py-2.5 bg-linear-to-r from-purple-500 to-pink-600 rounded-lg text-sm font-semibold text-white hover:shadow-lg hover:shadow-purple-500/50 transition-all flex items-center justify-center gap-2 group"
                               onClick={(e) => e.stopPropagation()}
                             >
                               <Globe size={14} />
